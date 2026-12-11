@@ -1,0 +1,448 @@
+
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Conoce más sobre Pablo Muiño Rodríguez, desarrollador de aplicaciones multiplataforma junior, su formación, experiencia y competencias.">
+        <meta name="author" content="Pablo Muiño Rodríguez">
+
+        <title>Sobre mí | Pablo Muiño Rodríguez</title>
+
+        <!-- Archivos css relacionados con la página -->
+        <link rel="stylesheet" href="../css/variables.css">
+        <link rel="stylesheet" href="../css/global.css">
+        <link rel="stylesheet" href="../css/componentes.css">
+        <link rel="stylesheet" href="../css/animaciones.css">
+        <link rel="stylesheet" href="../css/responsive.css">
+
+        <!-- Icono de la página -->
+        <link rel="icon" type="image/png" href="../assets/iconos/logo_portfolio.png">
+    </head>
+
+    <body>
+        <!-- HEADER: navegación principal -->
+        <header class="header">
+            <div class="header__contenedor">
+
+                <!-- Identidad / logotipo -->
+                <a href="./index.html" class="marca" aria-label="Ir al inicio"><span class="marca__icono">PM</span><span class="marca__nombre">Pablo Muiño Rodríguez</span></a>
+
+                <!-- Enlaces de navegación -->
+                <nav class="navegacion" id="menuNavegacion" aria-label="Navegación principal">
+                    <ul class="navegacion__lista">
+                        <li class="navegacion__elemento"><a href="./index.html" class="navegacion__enlace">Inicio</a></li>
+                        <li class="navegacion__elemento"><a href="./proyectos.html" class="navegacion__enlace">Proyectos</a></li>
+                        <li class="navegacion__elemento"><a href="./sobreMi.html" class="navegacion__enlace navegacion__enlace--activo" aria-current="page">Sobre mí</a></li>
+                        <li class="navegacion__elemento"><a href="./contacto.html" class="navegacion__enlace">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Enlace de descarga al CV -->
+                <a href="../assets/docs/CV_Pablo_Muino_Rodriguez.pdf" class="boton boton--principal header__cv" target="_blank" rel="noopener noreferrer">Descargar CV</a>
+
+                <!-- Botón para abrir el menú responsive -->
+                <button class="navegacion__boton navegacion__boton--abrir" id="btnAbrirMenu" type="button" aria-label="Abrir menú de navegación" aria-controls="menuNavegacion" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <!-- Botón para cerrar el menú responsive -->
+                <button class="navegacion__boton navegacion__boton--cerrar" id="btnCerrarMenu" type="button" aria-label="Cerrar menú de navegación" aria-controls="menuNavegacion">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </header>
+
+
+        <!-- MAIN: contenido principal -->
+        <main>
+
+            <!-- Presentación personal -->
+            <section class="sobre-mi-hero" id="inicio">
+                <div class="sobre-mi-hero__contenedor">
+                    <div class="sobre-mi-hero__contenido">
+                        <span class="sobre-mi-hero__etiqueta">UN POCO SOBRE MÍ</span>
+
+                        <h1 class="sobre-mi-hero__titulo">Conoce mi trayectoria y mi forma de trabajar.</h1>
+
+                        <p class="sobre-mi-hero__descripcion">Soy desarrollador de aplicaciones multiplataforma junior, con un perfil híbrido entre desarrollo de software y sistemas. Me interesa crear soluciones funcionales, aprender nuevas tecnologías y seguir creciendo profesionalmente.</p>
+
+                        <!-- Acciones principales -->
+                        <div class="sobre-mi-hero__acciones">
+                            <a href="./proyectos.html" class="boton boton--principal">Ver mis proyectos</a>
+                            <a href="../assets/docs/CV_Pablo_Muino_Rodriguez.pdf" class="boton boton--secundario" target="_blank" rel="noopener noreferrer">Descargar CV</a>
+                        </div>
+                    </div>
+
+                    <!-- Imagen personal -->
+                    <img src="../assets/img/img_cv.png" alt="Fotografía personal de frente">
+                </div>
+            </section>
+
+            <!-- Resumen de la trayectoria -->
+            <section class="sobre-mi-resumen" id="resumen">
+                <div class="seccion__contenedor">
+
+                    <!-- Cabecera de la sección -->
+                    <div class="seccion__cabecera">
+                        <div>
+                            <span class="seccion__etiqueta">MI RECORRIDO</span>
+
+                            <h2 class="seccion__titulo">Formación y experiencia</h2>
+
+                            <p class="seccion__descripcion">Mi recorrido combina formación en desarrollo de aplicaciones, conocimientos de sistemas y experiencia práctica en entornos profesionales.</p>
+                        </div>
+                    </div>
+
+                    <!-- Datos destacados de la trayectoria -->
+                    <div class="sobre-mi-resumen__datos">
+
+                        <!-- Titulaciones -->
+                        <article class="sobre-mi-resumen__dato">
+                            <span class="sobre-mi-resumen__numero">2</span>
+                            <h3 class="sobre-mi-resumen__titulo">Títulos de Grados</h3>
+                            <p class="sobre-mi-resumen__descripcion">Sistemas y redes, y desarrollo de aplicaciones.</p>
+                        </article>
+
+                        <!-- Experiencia -->
+                        <article class="sobre-mi-resumen__dato">
+                            <span class="sobre-mi-resumen__numero">10 meses</span>
+                            <h3 class="sobre-mi-resumen__titulo">Prácticas en desarrollo</h3>
+                            <p class="sobre-mi-resumen__descripcion">Experiencia en Europea Group trabajando con C# y .NET.</p>
+                        </article>
+
+                        <!-- Formación adicional -->
+                        <article class="sobre-mi-resumen__dato">
+                            <span class="sobre-mi-resumen__numero">Full Stack</span>
+                            <h3 class="sobre-mi-resumen__titulo">Formación continua</h3>
+                            <p class="sobre-mi-resumen__descripcion">Máster de Desarrollo Web Full Stack en CEI.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experiencia profesional -->
+            <section class="sobre-mi-experiencia" id="experiencia">
+                <div class="seccion__contenedor">
+
+                    <!-- Cabecera de la sección -->
+                    <div class="seccion__cabecera">
+                        <div>
+                            <span class="seccion__etiqueta">EXPERIENCIA</span>
+
+                            <h2 class="seccion__titulo">Mi experiencia profesional</h2>
+
+                            <p class="seccion__descripcion">Experiencias que me han permitido aplicar mis conocimientos, trabajar en equipo y enfrentarme a situaciones reales del entorno tecnológico.</p>
+                        </div>
+                    </div>
+
+                    <!-- Experiencias profesionales -->
+                    <div class="sobre-mi-experiencia__contenedor">
+
+                        <!-- Prácticas de desarrollo -->
+                        <article class="sobre-mi-experiencia__elemento">
+                            <div class="sobre-mi-experiencia__cabecera">
+                                <div>
+                                    <span class="sobre-mi-experiencia__tipo">Prácticas de empresa</span>
+
+                                    <h3 class="sobre-mi-experiencia__puesto">Desarrollador de software</h3>
+
+                                    <p class="sobre-mi-experiencia__empresa">Europea Group · Cádiz</p>
+                                </div>
+
+                                <span class="sobre-mi-experiencia__fecha">04/2024 – 06/2024 y 12/2024 – 06/2025</span>
+                            </div>
+
+                            <p class="sobre-mi-experiencia__descripcion">Participación en tareas de desarrollo de software, trabajando principalmente con C#, .NET y SQL Server.</p>
+
+                            <ul class="sobre-mi-experiencia__tareas">
+                                <li>Análisis de requisitos y modelado de bases de datos relacionales.</li>
+                                <li>Desarrollo de funcionalidades utilizando C# y .NET.</li>
+                                <li>Trabajo con SQL Server y herramientas de gestión de bases de datos.</li>
+                                <li>Uso de Git para el control de versiones y colaboración en proyectos.</li>
+                            </ul>
+
+                            <!-- Tecnologías utilizadas -->
+                            <div class="sobre-mi-experiencia__tecnologias">
+                                <span>C#</span>
+                                <span>.NET</span>
+                                <span>SQL Server</span>
+                                <span>Visual Studio</span>
+                                <span>Git</span>
+                            </div>
+                        </article>
+
+
+                        <!-- Prácticas de sistemas -->
+                        <article class="sobre-mi-experiencia__elemento">
+                            <div class="sobre-mi-experiencia__cabecera">
+                                <div>
+                                    <span class="sobre-mi-experiencia__tipo">Prácticas de empresa</span>
+
+                                    <h3 class="sobre-mi-experiencia__puesto">Técnico informático</h3>
+
+                                    <p class="sobre-mi-experiencia__empresa">Ayuntamiento de Rota</p>
+                                </div>
+
+                                <span class="sobre-mi-experiencia__fecha">04/2023 – 06/2023</span>
+                            </div>
+
+                            <p class="sobre-mi-experiencia__descripcion">Realización de tareas de soporte técnico y mantenimiento de equipos informáticos, adquiriendo experiencia en la resolución de incidencias y administración de sistemas.</p>
+
+                            <ul class="sobre-mi-experiencia__tareas">
+                                <li>Soporte técnico a usuarios y resolución de incidencias de hardware y software.</li>
+                                <li>Instalación y configuración de equipos, periféricos y programas.</li>
+                                <li>Mantenimiento y reparación de equipos informáticos.</li>
+                                <li>Control e inventario de material informático.</li>
+                            </ul>
+
+                            <!-- Tecnologías y conocimientos utilizados -->
+                            <div class="sobre-mi-experiencia__tecnologias">
+                                <span>Windows 10/11</span>
+                                <span>Windows Server</span>
+                                <span>Active Directory</span>
+                                <span>TCP/IP</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Formación académica -->
+            <section class="sobre-mi-formacion" id="formacion">
+                <div class="seccion__contenedor">
+
+                    <!-- Cabecera de la sección -->
+                    <div class="seccion__cabecera">
+                        <div>
+                            <span class="seccion__etiqueta">FORMACIÓN</span>
+
+                            <h2 class="seccion__titulo">Mi formación académica</h2>
+
+                            <p class="seccion__descripcion">Una base formativa orientada al desarrollo de software, las bases de datos y la administración de sistemas.</p>
+                        </div>
+                    </div>
+
+                    <!-- Estudios realizados -->
+                    <div class="sobre-mi-formacion__contenedor">
+
+                        <!-- Máster Full Stack -->
+                        <article class="sobre-mi-formacion__elemento">
+                            <span class="sobre-mi-formacion__fecha">En curso</span>
+
+                            <h3 class="sobre-mi-formacion__titulo">Máster en Desarrollo Web Full Stack</h3>
+
+                            <p class="sobre-mi-formacion__centro">CEI · Formación online</p>
+
+                            <p class="sobre-mi-formacion__descripcion">Formación orientada al desarrollo web, ampliando mis conocimientos de frontend y backend.</p>
+                        </article>
+
+                        <!-- Grado Superior DAM -->
+                        <article class="sobre-mi-formacion__elemento">
+                            <span class="sobre-mi-formacion__fecha">2023 - 2025</span>
+
+                            <h3 class="sobre-mi-formacion__titulo">Grado Superior en Desarrollo de Aplicaciones Multiplataforma</h3>
+
+                            <p class="sobre-mi-formacion__centro">IES Castillo de Luna</p>
+
+                            <p class="sobre-mi-formacion__descripcion">Formación en programación, desarrollo de aplicaciones, bases de datos y entornos de desarrollo. Proyecto final: ProCinema.</p>
+                        </article>
+
+                        <!-- Grado Medio SMR -->
+                        <article class="sobre-mi-formacion__elemento">
+                            <span class="sobre-mi-formacion__fecha">2021 - 2023</span>
+
+                            <h3 class="sobre-mi-formacion__titulo">Grado Medio en Sistemas Microinformáticos y Redes</h3>
+
+                            <p class="sobre-mi-formacion__centro">IES Castillo de Luna</p>
+
+                            <p class="sobre-mi-formacion__descripcion">Formación en montaje y mantenimiento de equipos, sistemas operativos, redes y servicios informáticos.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Competencias técnicas -->
+            <section class="sobre-mi-competencias" id="competencias">
+                <div class="seccion__contenedor">
+
+                    <!-- Cabecera de la sección -->
+                    <div class="seccion__cabecera">
+                        <div>
+                            <span class="seccion__etiqueta">CONOCIMIENTOS</span>
+
+                            <h2 class="seccion__titulo">Competencias técnicas</h2>
+
+                            <p class="seccion__descripcion">Tecnologías y herramientas con las que he trabajado durante mi formación, prácticas y proyectos personales.</p>
+                        </div>
+                    </div>
+
+                    <!-- Categorías de competencias -->
+                    <div class="sobre-mi-competencias__columnas">
+
+                        <!-- Lenguajes -->
+                        <article class="sobre-mi-competencias__columna">
+                            <h3 class="sobre-mi-competencias__titulo">Lenguajes</h3>
+
+                            <ul class="sobre-mi-competencias__lista">
+                                <li>Java</li>
+                                <li>C#</li>
+                                <li>SQL</li>
+                                <li>Python</li>
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>JavaScript</li>
+                            </ul>
+                        </article>
+
+                        <!-- Frameworks y desarrollo -->
+                        <article class="sobre-mi-competencias__columna">
+                            <h3 class="sobre-mi-competencias__titulo">Frameworks y desarrollo</h3>
+
+                            <ul class="sobre-mi-competencias__lista">
+                                <li>Spring Boot</li>
+                                <li>.NET Framework</li>
+                                <li>Windows Forms</li>
+                                <li>API REST</li>
+                                <li>Android Studio</li>
+                                <li>JavaFX</li>
+                            </ul>
+                        </article>
+
+                        <!-- Bases de datos y herramientas -->
+                        <article class="sobre-mi-competencias__columna">
+                            <h3 class="sobre-mi-competencias__titulo">Bases de datos y herramientas</h3>
+
+                            <ul class="sobre-mi-competencias__lista">
+                                <li>SQL Server</li>
+                                <li>SSMS</li>
+                                <li>Hibernate / JPA</li>
+                                <li>MongoDB</li>
+                                <li>Visual Studio</li>
+                                <li>Visual Studio Code</li>
+                                <li>Git y GitHub</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Cursos y certificaciones -->
+            <section class="sobre-mi-cursos" id="cursos">
+                <div class="seccion__contenedor">
+
+                    <!-- Cabecera de la sección -->
+                    <div class="seccion__cabecera">
+                        <div>
+                            <span class="seccion__etiqueta">FORMACIÓN COMPLEMENTARIA</span>
+
+                            <h2 class="seccion__titulo">Cursos y certificaciones</h2>
+
+                            <p class="seccion__descripcion">Formación adicional para ampliar mis conocimientos y explorar nuevas tecnologías.</p>
+                        </div>
+                    </div>
+
+                    <!-- Cursos realizados -->
+                    <div class="sobre-mi-cursos__contenedor">
+
+                        <!-- Curso de realidad virtual y aumentada -->
+                        <article class="sobre-mi-cursos__elemento">
+                            <h3 class="sobre-mi-cursos__titulo">Programación de Realidad Virtual y Realidad Aumentada en entornos 5G</h3>
+
+                            <p class="sobre-mi-cursos__centro">Integra Conocimiento & Innovación SL</p>
+
+                            <span class="sobre-mi-cursos__fecha">02/2026 – 03/2026</span>
+                        </article>
+
+                        <!-- Curso de IoT y Smart City -->
+                        <article class="sobre-mi-cursos__elemento">
+                            <h3 class="sobre-mi-cursos__titulo">Programación para soluciones de IoT y Smart City aplicables a entornos 5G</h3>
+
+                            <p class="sobre-mi-cursos__centro">Formación complementaria</p>
+
+                            <span class="sobre-mi-cursos__fecha">03/2026 – 04/2026</span>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Llamada a la acción para contactar -->
+            <section class="sobre-mi-contacto" id="contacto">
+                <div class="seccion__contenedor">
+                    <div class="sobre-mi-contacto__contenido">
+                        <span class="seccion__etiqueta">¿HABLAMOS?</span>
+
+                        <h2 class="seccion__titulo">¿Tienes un proyecto en mente?</h2>
+
+                        <p class="seccion__descripcion">Estoy abierto a nuevas oportunidades profesionales y a seguir aprendiendo dentro del mundo del desarrollo de software.</p>
+
+                        <a href="./contacto.html" class="boton boton--principal">Contacta conmigo</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER: información y enlaces -->
+        <footer class="footer">
+            <div class="footer__contenedor">
+
+                <!-- Identidad -->
+                <div class="footer__identidad">
+                    <a href="./index.html" class="marca marca--footer"><span class="marca__icono">PM</span><span class="marca__nombre">Pablo Muiño Rodríguez</span></a>
+
+                    <p class="footer__descripcion">Desarrollador de Aplicaciones Multiplataforma.</p>
+                </div>
+
+
+                <!-- Enlaces de navegación -->
+                <div class="footer__columna">
+                    <h3 class="footer__titulo">Navegación</h3>
+
+                    <ul class="footer__lista">
+                        <li><a href="./index.html">Inicio</a></li>
+                        <li><a href="./proyectos.html">Proyectos</a></li>
+                        <li><a href="./sobreMi.html">Sobre mí</a></li>
+                        <li><a href="./contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+
+                <!-- Enlaces de contacto -->
+                <div class="footer__columna">
+                    <h3 class="footer__titulo">Contacto</h3>
+
+                    <ul class="footer__lista">
+                        <li><a href="mailto:pabmuirod@gmail.com">pabmuirod@gmail.com</a></li>
+                        <li><a href="https://www.linkedin.com/in/pablo-muiño-62a3a3372" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://github.com/Pablo-Muino" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    </ul>
+                </div>
+
+
+                <!-- Información adicional -->
+                <div class="footer__columna">
+                    <h3 class="footer__titulo">Información</h3>
+
+                    <ul class="footer__lista">
+                        <li><a href="../assets/docs/CV_Pablo_Muino_Rodriguez.pdf" target="_blank" rel="noopener noreferrer">Descargar CV</a></li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <!-- Copyright -->
+            <div class="footer__inferior">
+                <p>© <span id="anioActual"></span> Pablo Muiño Rodríguez. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+
+        <!-- Scripts que se ejecutan en esta página -->
+        <script src="../js/main.js"></script>
+        <script src="../js/navegacion.js"></script>
+        <script src="../js/animaciones.js"></script>
+    </body>
+</html>

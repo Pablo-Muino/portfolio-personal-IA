@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Descubre los detalles de los proyectos de desarrollo realizados por Pablo Muiño Rodríguez.">
+        <meta name="author" content="Pablo Muiño Rodríguez">
+
+        <title>Detalle del proyecto | Pablo Muiño Rodríguez</title>
+
+        <!-- Archivos css relacionados con la página -->
+        <link rel="stylesheet" href="../css/variables.css">
+        <link rel="stylesheet" href="../css/global.css">
+        <link rel="stylesheet" href="../css/componentes.css">
+        <link rel="stylesheet" href="../css/animaciones.css">
+        <link rel="stylesheet" href="../css/responsive.css">
+
+        <!-- Icono de la página -->
+        <link rel="icon" type="image/png" href="../assets/iconos/logo_portfolio.png">
+    </head>
+
+    <body>
+        <!-- HEADER: navegación principal -->
+        <header class="header">
+            <div class="header__contenedor">
+
+                <!-- Identidad / logotipo -->
+                <a href="./index.html" class="marca" aria-label="Ir al inicio"><span class="marca__icono">PM</span><span class="marca__nombre">Pablo Muiño Rodríguez</span></a>
+
+                <!-- Enlaces de navegación -->
+                <nav class="navegacion" id="menuNavegacion" aria-label="Navegación principal">
+                    <ul class="navegacion__lista">
+                        <li class="navegacion__elemento"><a href="./index.html" class="navegacion__enlace">Inicio</a></li>
+                        <li class="navegacion__elemento"><a href="./proyectos.html" class="navegacion__enlace navegacion__enlace--activo" aria-current="page">Proyectos</a></li>
+                        <li class="navegacion__elemento"><a href="./sobreMi.html" class="navegacion__enlace">Sobre mí</a></li>
+                        <li class="navegacion__elemento"><a href="./contacto.html" class="navegacion__enlace">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Enlace de descarga al CV -->
+                <a href="../assets/docs/CV_Pablo_Muino_Rodriguez.pdf" class="boton boton--principal header__cv" target="_blank" rel="noopener noreferrer">Descargar CV</a>
+
+                <!-- Botón para abrir el menú responsive -->
+                <button class="navegacion__boton navegacion__boton--abrir" id="btnAbrirMenu" type="button" aria-label="Abrir menú de navegación" aria-controls="menuNavegacion" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <!-- Botón para cerrar el menú responsive -->
+                <button class="navegacion__boton navegacion__boton--cerrar" id="btnCerrarMenu" type="button" aria-label="Cerrar menú de navegación" aria-controls="menuNavegacion">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- MAIN: contenido principal -->
+        <main id="detalleProyecto">
+
+            <!-- Cabecera del proyecto -->
+            <section class="proyecto-detalle__hero" id="inicio">
+                <div class="seccion__contenedor">
+
+                    <!-- Enlace para volver a la página Proyectos -->
+                    <a href="./proyectos.html" class="enlace-enfasis proyecto-detalle__volver"><span aria-hidden="true">←</span>Volver a proyectos</a>
+
+                    <!-- Información principal del proyecto cargada mediante JavaScript -->
+                    <div class="proyecto-detalle__cabecera" id="proyectoCabecera">
+                        <span class="seccion__etiqueta" id="proyectoCategoria">CATEGORÍA</span>
+
+                        <h1 class="seccion__titulo" id="proyectoTitulo">Cargando proyecto...</h1>
+
+                        <p class="seccion__descripcion" id="proyectoDescripcion"></p>
+
+                        <!-- Tecnologías principales del proyecto -->
+                        <div class="proyecto-detalle__tecnologias" id="proyectoTecnologias">
+                            <!-- Contenido generado mediante JavaScript -->
+                        </div>
+                    </div>
+
+                    <!-- Imagen principal del proyecto -->
+                    <div class="proyecto-detalle__imagen-principal" id="proyectoImagenPrincipal">
+                        <!-- Imagen generada mediante JavaScript -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Información general del proyecto -->
+            <section class="proyecto-detalle__informacion">
+                <div class="seccion__contenedor">
+
+                    <!-- Contexto y objetivo del proyecto -->
+                    <article class="proyecto-detalle__bloque" id="bloqueContexto">
+                        <span class="seccion__etiqueta">01 / CONTEXTO</span>
+
+                        <h2 class="seccion__titulo">El proyecto</h2>
+
+                        <div class="proyecto-detalle__texto" id="proyectoContexto">
+                            <!-- Contenido generado mediante JavaScript -->
+                        </div>
+                    </article>
+
+                    <!-- Solución desarrollada -->
+                    <article class="proyecto-detalle__bloque" id="bloqueSolucion">
+                        <span class="seccion__etiqueta">02 / SOLUCIÓN</span>
+
+                        <h2 class="seccion__titulo">¿Qué he desarrollado?</h2>
+
+                        <div class="proyecto-detalle__texto" id="proyectoSolucion">
+                            <!-- Contenido generado mediante JavaScript -->
+                        </div>
+                    </article>
+
+                    <!-- Funcionalidades principales -->
+                    <article class="proyecto-detalle__bloque" id="bloqueFuncionalidades">
+                        <span class="seccion__etiqueta">03 / FUNCIONALIDADES</span>
+
+                        <h2 class="seccion__titulo">Características principales</h2>
+
+                        <div class="proyecto-detalle__funcionalidades" id="proyectoFuncionalidades">
+                            <!-- Contenido generado mediante JavaScript -->
+                        </div>
+                    </article>
+
+                    <!-- Tecnologías y herramientas utilizadas -->
+                    <article class="proyecto-detalle__bloque" id="bloqueTecnologias">
+                        <span class="seccion__etiqueta">04 / TECNOLOGÍAS</span>
+
+                        <h2 class="seccion__titulo">Tecnologías utilizadas</h2>
+
+                        <div class="proyecto-detalle__tecnologias-listado" id="proyectoTecnologiasListado">
+                            <!-- Contenido generado mediante JavaScript -->
+                        </div>
+                    </article>
+
+                    <!-- Arquitectura y estructura del proyecto -->
+                    <article class="proyecto-detalle__bloque" id="bloqueArquitectura">
+                        <span class="seccion__etiqueta">05 / DESARROLLO</span>
+
+                        <h2 class="seccion__titulo">Arquitectura y desarrollo</h2>
+
+                        <div class="proyecto-detalle__texto" id="proyectoArquitectura">
+                            <!-- Contenido generado mediante JavaScript -->
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Galería de imágenes del proyecto -->
+            <section class="proyecto-detalle__galeria" id="bloqueGaleria">
+                <div class="seccion__contenedor">
+
+                    <!-- Cabecera de la galería -->
+                    <div class="seccion__cabecera">
+                        <div>
+                            <span class="seccion__etiqueta">06 / GALERÍA</span>
+
+                            <h2 class="seccion__titulo">Explora el proyecto</h2>
+
+                            <p class="seccion__descripcion">Una selección de imágenes que muestran el resultado y las diferentes partes del desarrollo.</p>
+                        </div>
+                    </div>
+
+                    <!-- Imágenes cargadas mediante JavaScript -->
+                    <div class="proyecto-detalle__galeria-contenedor" id="proyectoGaleria">
+                        <!-- Contenido generado mediante JavaScript -->
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Enlaces externos y navegación entre proyectos -->
+            <section class="proyecto-detalle__enlaces">
+                <div class="seccion__contenedor">
+
+                    <!-- Enlace al repositorio o demostración del proyecto -->
+                    <div class="proyecto-detalle__acciones" id="proyectoAcciones">
+                        <!-- Contenido generado mediante JavaScript -->
+                    </div>
+
+                    <!-- Enlace para volver a la página Proyectos -->
+                    <div class="proyecto-detalle__navegacion" id="navegacionProyectos">
+                        <a href="./proyectos.html" class="boton boton--secundario">Volver a proyectos</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+
+        <!-- FOOTER: información y enlaces -->
+        <footer class="footer">
+            <div class="footer__contenedor">
+
+                <!-- Identidad -->
+                <div class="footer__identidad">
+                    <a href="./index.html" class="marca marca--footer"><span class="marca__icono">PM</span><span class="marca__nombre">Pablo Muiño Rodríguez</span></a>
+
+                    <p class="footer__descripcion">Desarrollador de Aplicaciones Multiplataforma.</p>
+                </div>
+
+
+                <!-- Enlaces de navegación -->
+                <div class="footer__columna">
+                    <h3 class="footer__titulo">Navegación</h3>
+
+                    <ul class="footer__lista">
+                        <li><a href="./index.html">Inicio</a></li>
+                        <li><a href="./proyectos.html">Proyectos</a></li>
+                        <li><a href="./sobreMi.html">Sobre mí</a></li>
+                        <li><a href="./contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+
+
+                <!-- Enlaces de contacto -->
+                <div class="footer__columna">
+                    <h3 class="footer__titulo">Contacto</h3>
+
+                    <ul class="footer__lista">
+                        <li><a href="mailto:pabmuirod@gmail.com">pabmuirod@gmail.com</a></li>
+                        <li><a href="https://www.linkedin.com/in/pablo-muiño-62a3a3372" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://github.com/Pablo-Muino" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    </ul>
+                </div>
+
+
+                <!-- Información adicional -->
+                <div class="footer__columna">
+                    <h3 class="footer__titulo">Información</h3>
+
+                    <ul class="footer__lista">
+                        <li><a href="../assets/docs/CV_Pablo_Muino_Rodriguez.pdf" target="_blank" rel="noopener noreferrer">Descargar CV</a></li>
+                    </ul>
+                </div>
+            </div>
+
+
+            <!-- Copyright -->
+            <div class="footer__inferior">
+                <p>© <span id="anioActual"></span> Pablo Muiño Rodríguez. Todos los derechos reservados.</p>
+            </div>
+        </footer>
+
+
+        <!-- Scripts que se efectuan en esta página -->
+        <script src="../js/main.js" defer></script>
+        <script src="../js/navegacion.js" defer></script>
+        <script src="../js/proyectos.js" defer></script>
+        <script src="../js/galeria.js" defer></script>
+        <script src="../js/animaciones.js" defer></script>
+    </body>
+</html>
