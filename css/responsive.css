@@ -1,0 +1,108 @@
+
+/* 
+    ------------- TABLETS Y PANTALLAS MEDIANAS (1000px) -----------------------------------------------------------------------------------------------
+*/
+
+@media (max-width: 1000px) {
+
+    /* Títulos y textos */
+
+    h1 {
+        font-size: 2.5rem;      /*Se reduce el tamaño del título principal*/
+    }
+
+    h2 {
+        font-size: 2rem;        /*Se reduce el tamaño de los títulos de segundo nivel*/
+    }
+
+    /* Contendores generales */
+
+    .seccion__contenedor {
+        width: 90%;     /*Se aumenta el espacio disponible en el ancho*/
+    }
+
+    /* Footer */
+
+    .footer__contenedor {
+        grid-template-columns: repeat(2, 1fr);      /*Se reorganiza el footer en dos columnas iguales*/
+    }
+}
+
+
+/* 
+    ------------- MÓVILES Y PANTALLAS PEQUEÑAS (750px) -----------------------------------------------------------------------------------------------
+*/
+
+@media (max-width: 750px) {
+
+    /* Títulos y textos */
+
+    h1 {
+        font-size: 2rem;        /*Se reduce el tamaño del título principal*/
+    }
+
+    h2 {
+        font-size: 1.75rem;     /*Se reduce el tamaño de los títulos de segundo nivel*/
+    }
+
+    h3 {
+        font-size: 1.3rem;      /*Se reduce el tamaño de los títulos de tercer nivel*/
+    }
+
+    body {
+        font-size: 15px;        /*Se reduce el tamaño general del texto*/
+    }
+
+    /* Contenedores generales */
+
+    .seccion__contenedor {
+        width: 92%;     /*Se cambia el ancho para que ocupe un 92% del total*/
+    }
+
+    .seccion__cabecera {
+        margin-bottom: 2rem;        /*Se reduce el margen inferior del encabezado*/
+    }
+
+    /* Header y navegación */
+
+    .header__contenedor {
+        min-height: 70px;       /*Se reduce la altura del encabezado*/
+    }
+
+    /* Footer */
+
+    .footer__contenedor {
+        grid-template-columns: 1fr;     /*Se reorganiza las columnas del footer*/
+    }
+
+    .footer__inferior {
+        flex-direction: column;     /*Se colocan los elementos inferiores del footer en una sola columna*/
+        text-align: center;     /*Se centra el contenido inferior del footer*/
+        gap: 1rem;      /*Se añade una seoaración entre elementos de 1rem*/
+    }
+}
+
+
+/* 
+    ------------- MÓVILES MUY PEQUEÑOS (480px) -----------------------------------------------------------------------------------------------
+
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;      PARTE AÑADIDA POR LA IA QUE NO HE PEDIDO NI AFECTA AL DESARROLLO DEL PROYECTO
+    }
+
+    .seccion__contenedor {
+        width: 94%;
+    }
+
+    .footer__contenedor {
+        gap: 2rem;
+    }
+}
+
+*/

@@ -1,0 +1,341 @@
+
+/*
+    ------------- HEADER Y NAVEGACIÓN -----------------------------------------------------------------------------------------------
+*/
+
+/*
+    Contenedor principal del header
+*/
+.header {
+    position: sticky;       /*El header se mantiene visible al desplazarse por la página*/
+    top: 0;     /*Se indica que permanezca pegado a la parte superior*/
+    z-index: 1000;      /*Se coloca por delante del resto de elementos*/
+    width: 100%;        /*El header ocupa todo el ancho disponible*/
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E5E7EB;       /*Se añade un borde inferior de 1px para separar el header del contenido*/
+}
+
+.header__contenedor {
+    display: flex;
+    justify-content: space-between;     /*Los elementos están distribuidos con un espacio en medio en el eje principal*/
+    align-items: center;        /*Los elementos están centrados en el eje horizontal*/
+    max-width: 1200px;      /*Se establece un ancho máximo para el contenido*/
+    min-height: 85px;       /*Se establece una altura mínima para el contenido*/
+    margin: 0 auto;     /*Se centra el contenedor horizontalmente*/
+    padding: 0 40px;        /*Se añade un espacio interior a ambos lados de 40px*/
+}
+
+/*
+    Identidad / logotipo
+*/
+.marca {
+    display: inline-flex;
+    align-items: center;        /*Los elementos están centrados en el eje horizontal*/
+    gap: 12px;      /*Se establece un espaciado de 12px*/
+    color: #102D50;
+    text-decoration: none;      /*Se elimina la decoración del enlace*/
+}
+
+.marca__icono {
+    display: flex;
+    justify-content: center;        /*Los elementos están centrados en el eje principal*/
+    align-items: center;        /*Los elementos están centrados en el eje horizontal*/
+    width: 42px;        /*Se establece el ancho a 42px*/
+    height: 42px;       /*Se establece la altura a 42px*/
+    border-radius: 10px;        /*Se redondean las esquinas del icono*/
+    background-color: #102D50;
+    color: #FFFFFF;
+    font-size: 1rem;        /*Se establece el tamaño de la fuente a 1rem*/
+    font-weight: bold;      /*La fuente está en negrita*/
+}
+
+.marca__nombre {
+    color: #102D50;
+    font-size: 1rem;        /*Se establece el tamaño de fuente a 1rem*/
+    font-weight: bold;      /*La fuente está en negrita*/
+}
+
+/*
+    Enlaces de navegación
+*/
+.navegacion__lista {
+    display: flex;
+    align-items: center;        /*Los elementos están centrados en el eje horizontal*/
+    gap: 30px;      /*Se establece un espacio de 30px entre elementos*/
+    list-style: none;       /*Se eliminan los marcadores de la lista*/
+}
+
+.navegacion__enlace {
+    position: relative;     /*Se utiliza como referencia el elemento padre*/
+    padding: 10px 0;        /*Se añade espacio vertical de 10px*/
+    color: #34495E;
+    font-size: 0.95rem;     /*Se establece el tamaño de fuente a 0.95rem*/
+    font-weight: 500;       /*Se establece el grosor de la fuente a 500*/
+    text-decoration: none;      /*Se elimina el subrayado de los enlaces*/
+}
+
+.navegacion__enlace:hover,
+.navegacion__enlace--activo {
+    color: #B85D8B;     /*Se cambia el color del enlace al pasar el ratón o cuando está activo*/
+}
+
+.navegacion__enlace--activo::after {
+    content: "";        /*Se crea un elemento vacío para mostrar la línea inferior*/
+    position: absolute;     /*Se coloca respecto a la posición del enlace*/
+    bottom: 0;      /*Se sitúa en la parte inferior del enlace*/
+    left: 0;       /*Se sitúa desde el extremo izquierdo*/
+    width: 100%;        /*La línea ocupa todo el ancho del enlace*/
+    height: 2px;        /*Se establece el grosor de la línea a 2px*/
+    background-color: #B85D8B;
+}
+
+/*
+    Botones del menú responsive
+*/
+.navegacion__boton {
+    display: none;      /*Los botones del menú no se muestran en la versión de escritorio*/
+    justify-content: center;        /*Se centran horizontalmente sus elementos*/
+    align-items: center;        /*Se centran verticalmente sus elementos*/
+    border: none;       /*Se elimina el borde del botón*/
+    background: none;       /*Se elimina el color de fondo del botón*/
+    cursor: pointer;        /*Se muestra el cursor de selección al pasar por encima*/
+}
+
+.navegacion__boton span {
+    display: block;     /*Cada línea del botón se muestra como un bloque*/
+    width: 25px;        /*Se establece el ancho de cada línea a 25px*/
+    height: 2px;        /*Se establece el grosor de cada línea a 2px*/
+    background-color: #102D50;
+}
+
+/*
+    ------------- BOTONES Y ENLACES DESTACADOS -----------------------------------------------------------------------------------------------
+*/
+
+/*
+    Estilos generales de los botones
+*/
+.boton {
+    display: inline-flex;       /*El contenido del botón se coloca mediante flexbox*/
+    justify-content: center;        /*Se centra horizontalmente el contenido*/
+    align-items: center;        /*Se centra verticalmente el contenido*/
+    gap: 8px;       /*Se establece un espacio entre los elementos del botón de 8px*/
+    padding: 13px 24px;      /*Se añade espacio interior al botón (13px verticalmente y 24px horizontalmente)*/
+    border: 1px solid transparent;      /*Se establece un borde transparente*/
+    border-radius: 6px;     /*Se redondean las esquinas del botón*/
+    font-size: 0.95rem;     /*Se establece el tamaño del texto a 095rem*/
+    font-weight: 600;       /*Se establece el grosor del texto a 600*/
+    text-align: center;     /*Se centra el texto*/
+    text-decoration: none;      /*Se elimina el subrayado si el botón es un enlace*/
+    cursor: pointer;        /*Se muestra el cursor de selección al pasar por encima*/
+}
+
+/*
+    Botón principal
+*/
+.boton--principal {
+    border-color: #102D50;
+    background-color: #102D50;
+    color: #FFFFFF;
+}
+
+.boton--principal:hover {
+    border-color: #B85D8B;      /*Se cambia el color del borde al pasar el ratón*/
+    background-color: #B85D8B;      /*Se cambia el color de fondo al pasar el ratón*/
+    color: #FFFFFF;
+}
+
+/*
+    Botón secundario
+*/
+.boton--secundario {
+    border-color: #102D50;
+    background-color: transparent;
+    color: #102D50;
+}
+
+.boton--secundario:hover {
+    background-color: #102D50;      /*Se cambia el fondo al pasar el ratón*/
+    color: #FFFFFF;
+}
+
+/*
+    Enlaces destacados de las secciones
+*/
+.enlace-enfasis {
+    display: inline-flex;
+    align-items: center;        /*Se centran verticalmente sus elementos*/
+    gap: 8px;       /*Se establece un espacio entre elementos de 8px*/
+    color: #B85D8B;
+    font-size: 0.95rem;     /*Se establece el tamaño del texto a 0.95rem*/
+    font-weight: 600;       /*Se muestra el texto con un grosor seminegrita*/
+    text-decoration: none;      /*Se elimina el subrayado del enlace*/
+}
+
+.enlace-enfasis:hover {
+    color: #102D50;
+}
+
+/*
+    ------------- CONTENEDORES Y TARJETAS -----------------------------------------------------------------------------------------------
+*/
+
+/*
+    Contenedor general de las secciones
+*/
+.seccion__contenedor {
+    width: 100%;        /*El contenedor ocupa todo el ancho disponible*/
+    max-width: 1200px;      /*Se establece un ancho máximo para el contenido*/
+    margin: 0 auto;     /*Se centra el contenedor horizontalmente*/
+    padding: 0 40px;        /*Se añade un espacio interior a ambos lados de 40px*/
+}
+
+/*
+    Cabecera de las secciones
+*/
+.seccion__cabecera {
+    display: flex;
+    justify-content: space-between;     /*Se distribuyen los elementos dejando espacio entre ellos*/
+    align-items: flex-end;      /*Se alinean los elementos respecto a su parte inferior*/
+    gap: 30px;      /*Se establece un espacio entre elementos de 30px*/
+    margin-bottom: 40px;        /*Se añade un espacio inferior de 40px*/
+}
+
+/*
+    Etiquetas de las secciones
+*/
+.seccion__etiqueta {
+    display: inline-block;
+    margin-bottom: 12px;        /*Se añade un espaciado inferior de 12px*/
+    color: #B85D8B;
+    font-size: 0.8rem;      /*Se establece el tamaño del texto a 0.8rem*/
+    font-weight: bold;      /*Se muestra el texto en negrita*/
+    letter-spacing: 2px;        /*Se aumenta el espacio entre las letras de 2px*/
+}
+
+/*
+    Títulos y descripciones de las secciones
+*/
+.seccion__titulo {
+    margin-bottom: 15px;        /*Se añade un margen inferior de 15px*/
+    color: #102D50;
+    font-size: 2.2rem;      /*Se establece el tamaño del título a 2.2rem*/
+    font-weight: 700;       /*Se muestra el título en negrita*/
+}
+
+.seccion__descripcion {
+    max-width: 650px;       /*Se establece un ancho máximo para la descripción*/
+    color: #667085;
+    font-size: 1rem;        /*Se establece el tamaño del texto a 1rem*/
+    line-height: 1.7;       /*Se aumenta el espacio entre las líneas*/
+}
+
+/*
+    Estilos generales de las tarjetas
+*/
+.proyecto-card,
+.tarjeta {
+    overflow: hidden;       /*Se oculta el contenido que sobresalga de la tarjeta*/
+    border: 1px solid #E5E7EB;       /*Se establece un borde alrededor de la tarjeta*/
+    border-radius: 10px;        /*Se redondean las esquinas de la tarjeta*/
+    background-color: #FFFFFF;
+}
+
+/*
+    ------------- FOOTER -----------------------------------------------------------------------------------------------
+*/
+
+/*
+    Contenedor principal del footer
+*/
+.footer {
+    padding-top: 60px;      /*Se añade espacio superior de 60px*/
+    background-color: #0A0F2C;
+    color: #FFFFFF;
+}
+
+.footer__contenedor {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;       /*Se establecen cuatro columnas, dando más espacio a la primera*/
+    gap: 40px;      /*Se establece un espacio entre las columnas de 40px*/
+    max-width: 1200px;      /*Se establece un ancho máximo para el contenido*/
+    margin: 0 auto;     /*Se centra el contenedor horizontalmente*/
+    padding: 0 40px 50px;       /*Se añade espacio interior a ambos lados y en la parte inferior*/
+}
+
+.marca--footer .marca__icono {
+    background-color: #FFFFFF;
+    color: #102D50;
+}
+
+.marca--footer .marca__nombre {
+    color: #FFFFFF;
+}
+
+.footer__descripcion {
+    max-width: 280px;       /*Se establece un ancho máximo para la descripción*/
+    margin-top: 18px;       /*Se añade un espacio encima de la descripción*/
+    color: #D0D5DD;
+    font-size: 0.9rem;      /*Se establece el tamaño del texto a 0.9rem*/
+    line-height: 1.6;       /*Se aumenta el espacio entre las líneas*/
+}
+
+/*
+    Columnas y títulos del footer
+*/
+.footer__columna {
+    display: flex;
+    flex-direction: column;     /*Se colocan los elementos en una sola columna*/
+    gap: 18px;      /*Se establece un espacio entre elementos de 18px*/
+}
+
+.footer__titulo {
+    color: #FFFFFF;
+    font-size: 1rem;        /*Se establece el tamaño del título a 1rem*/
+    font-weight: 600;       /*Se establece el grosor del título*/
+}
+
+.footer__lista {
+    display: flex;
+    flex-direction: column;     /*Se colocan los enlaces en una sola columna*/
+    gap: 12px;      /*Se establece un espacio entre elementos de 12px*/
+    list-style: none;       /*Se eliminan los marcadores de la lista*/
+}
+
+.footer__lista a {
+    color: #D0D5DD;
+    font-size: 0.9rem;      /*Se establece el tamaño de los enlaces a 0.9rem*/
+    font-weight: normal;        /*Se elimina el grosor adicional del texto*/
+    text-decoration: none;      /*Se elimina el subrayado de los enlaces*/
+}
+
+.footer__lista a:hover {
+    color: #D98BAF;
+}
+
+/*
+    Parte inferior del footer
+*/
+.footer__inferior {
+    padding: 22px 40px;     /*Se añade espacio interior en todas las direcciones*/
+    border-top: 1px solid #29304A;       /*Se añade un borde superior para separar el copyright*/
+    text-align: center;     /*Se centra el texto*/
+}
+
+.footer__inferior p {
+    color: #AEB6C5;     /*Se establece un color más suave para el texto*/
+    font-size: 0.85rem;     /*Se establece un tamaño de texto reducido*/
+}
+
+/*
+    ------------- ACCESIBILIDAD -----------------------------------------------------------------------------------------------
+*/
+
+/*
+    Indicador visible al seleccionar elementos con el teclado
+*/
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #D98BAF;     /*Se muestra un borde visible alrededor del elemento seleccionado*/
+    outline-offset: 4px;        /*Se separa el borde del elemento 4px*/
+}

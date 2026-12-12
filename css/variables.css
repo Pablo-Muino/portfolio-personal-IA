@@ -1,0 +1,106 @@
+
+/* 
+    ------------- COLORES -----------------------------------------------------------------------------------------------
+*/
+
+:root {
+    /* Colores principales */
+
+    --color-primario: #102D50;      /*Azul marino utilizado como color principal*/
+    --color-secundario: #D98BAF;        /*Rosa utilizado como color secundario*/
+    --color-acento: #B85D8B;        /*Rosa oscuro utilizado para destacar elementos*/
+
+    /* Colores de fondo */
+
+    --color-fondo: #FFFFFF;     /*Blanco utilizado como fondo principal*/
+    --color-fondo-secundario: #F5DCE9;      /*Rosa claro utilizado para diferenciar secciones*/
+    --color-fondo-alternativo: #F4F6F8;     /*Gris claro utilizado para fondos alternativos*/
+
+    /* Colores de texto */
+
+    --color-texto: #102D50;     /*Azul marino utilizado para los textos principales*/
+    --color-texto-secundario: #66788A;      /*Gris azulado utilizado para textos secundarios*/
+    --color-texto-claro: #FFFFFF;       /*Blanco utilizado sobre fondos oscuros*/
+
+    /* Colores de bordes */
+
+    --color-borde: #D9E0E8;     /*Gris claro utilizado para los bordes y separadores*/
+}
+
+
+/* 
+    ------------- TIPOGRAFÍA -----------------------------------------------------------------------------------------------
+*/
+
+:root {
+    --fuente-principal: Arial, Helvetica, sans-serif;       /*Tipografía general utilizada en el proyecto*/
+
+    --tamano-texto: 16px;       /*Tamaño general del texto*/
+    --tamano-texto-pequeno: 0.875rem;       /*Tamaño para textos secundarios y pequeños*/
+
+    --tamano-titulo-principal: 3rem;        /*Tamaño de los títulos principales*/
+    --tamano-titulo-secundario: 2.25rem;        /*Tamaño de los títulos de segundo nivel*/
+    --tamano-titulo-terciario: 1.5rem;      /*Tamaño de los títulos de tercer nivel*/
+
+    --peso-normal: 400;     /*Grosor normal de la tipografía*/
+    --peso-medio: 500;      /*Grosor intermedio de la tipografía*/
+    --peso-negrita: 700;        /*Grosor destacado de la tipografía*/
+
+    --altura-linea: 1.6;        /*Separación general entre líneas de texto*/
+}
+
+
+/* 
+    ------------- ESPACIADOS -----------------------------------------------------------------------------------------------
+*/
+
+:root {
+    --espacio-xs: 0.5rem;       /*Espacio muy pequeño*/
+    --espacio-sm: 1rem;     /*Espacio pequeño*/
+    --espacio-md: 1.5rem;       /*Espacio mediano*/
+    --espacio-lg: 2rem;     /*Espacio grande*/
+    --espacio-xl: 3rem;     /*Espacio muy grande*/
+    --espacio-xxl: 4rem;        /*Espacio extra grande*/
+
+    --ancho-contenedor: 1200px;     /*Ancho máximo de los contenedores principales*/
+    --ancho-contenedor-texto: 800px;        /*Ancho máximo para bloques con mucho texto*/
+}
+
+
+/* 
+    ------------- BORDES Y SOMBRAS -----------------------------------------------------------------------------------------------
+*/
+
+:root {
+    --radio-pequeno: 5px;       /*Redondeo pequeño para elementos*/
+    --radio-medio: 10px;        /*Redondeo medio para tarjetas y contenedores*/
+    --radio-grande: 20px;       /*Redondeo grande para elementos destacados*/
+    --radio-circular: 50%;      /*Redondeo circular para imágenes y elementos redondos*/
+
+    --borde-fino: 1px solid var(--color-borde);     /*Borde fino para separar elementos*/
+
+    --sombra-suave: 0 4px 15px rgba(16, 45, 80, 0.08);      /*Sombra ligera para tarjetas y contenedores*/
+    --sombra-media: 0 8px 25px rgba(16, 45, 80, 0.12);      /*Sombra más marcada para elementos destacados*/
+}
+
+
+/* 
+    ------------- TRANSICIONES Y ANIMACIONES -----------------------------------------------------------------------------------------------
+*/
+
+:root {
+    --transicion-rapida: 0.2s ease;     /*Transición rápida para cambios pequeños*/
+    --transicion-normal: 0.3s ease;     /*Transición general para interacciones*/
+    --transicion-lenta: 0.5s ease;      /*Transición lenta para animaciones más visibles*/
+}
+
+
+/* 
+    ------------- CAPAS Y ESTRUCTURAS -----------------------------------------------------------------------------------------------
+*/
+
+:root {
+    --z-header: 1000;       /*Nivel de visualización del header*/
+    --z-menu: 1100;     /*Nivel de visualización del menú desplegable*/
+    --z-modal: 1200;        /*Nivel de visualización de ventanas modales*/
+}

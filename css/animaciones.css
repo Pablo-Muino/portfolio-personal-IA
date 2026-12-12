@@ -1,0 +1,193 @@
+/*
+    ------------- ANIMACIONES Y TRANSICIONES -------------------------------------------------------------------------------------------
+*/
+
+/*
+    Animación de aparición desde abajo
+*/
+@keyframes aparecerDesdeAbajo {
+    from {
+        opacity: 0;     /*La opacidad inicial es de 0 (invisible)*/
+        transform: translateY(30px);        /*La posición inicial es de 30px hacia abajo desde la posición original*/
+    }
+
+    to {
+        opacity: 1;     /*La opacidad final es de 1 (visible)*/
+        transform: translateY(0);       /*La posición final es la original*/
+    }
+}
+
+/*
+    Animación de aparición desde arriba
+*/
+@keyframes aparecerDesdeArriba {
+    from {
+        opacity: 0;     /*La opacidad inicial es de 0 (invisible)*/
+        transform: translateY(-30px);       /*La posición inicial es de 30px hacia arriba desde la posición original*/
+    }
+
+    to {
+        opacity: 1;     /*La opacidad final es de 1 (visible)*/
+        transform: translateY(0);       /*La posición final es la original*/
+    }
+}
+
+/*
+    Animación de aparición desde la izquierda
+*/
+@keyframes aparecerDesdeIzquierda {
+    from {
+        opacity: 0;     /*La opacidad inicial es de 0 (invisible)*/
+        transform: translateX(-30px);       /*La posición inicial es de 30px hacia la izquierda desde la posición original*/
+    }
+
+    to {
+        opacity: 1;     /*La opacidad final es de 1 (visible)*/
+        transform: translateX(0);       /*La posición final es la original*/
+    }
+}
+
+/*
+    Animación de aparición desde la derecha
+*/
+@keyframes aparecerDesdeDerecha {
+    from {
+        opacity: 0;     /*La opacidad inicial es de 0 (invisible)*/
+        transform: translateX(30px);        /*La posición inicial es de 30px hacia la derecha desde la posición original*/
+    }
+
+    to {
+        opacity: 1;     /*La opacidad final es de 1 (visible)*/
+        transform: translateX(0);       /*La posición final es la original*/
+    }
+}
+
+/*
+    Animación de aparición mediante opacidad
+*/
+@keyframes aparecer {
+    from {
+        opacity: 0;     /*La opacidad inicial es de 0 (invisible)*/
+    }
+
+    to {
+        opacity: 1;     /*La opacidad final es de 1 (visible)*/
+    }
+}
+
+/*
+    Animación de desplazamiento continuo
+*/
+@keyframes flotacion {
+    0%, 100% {
+        transform: translateY(0);       /*La posición inicial y la final es la original*/
+    }
+
+    50% {
+        transform: translateY(-8px);        /*La posición a la mitad de la animación es de 8px hacia arriba (efecto de flotar)*/
+    }
+}
+
+/*
+    ------------- CLASES DE ANIMACIÓN -----------------------------------------------------------------------------------------------
+*/
+
+/*
+    Animaciones de entrada
+*/
+.animacion-aparecer {
+    animation: aparecer 0.8s ease both;     /*La animación aparecer tardará 0.8s e incrementalmente*/
+}
+
+.animacion-desde-abajo {
+    animation: aparecerDesdeAbajo 0.8s ease both;       /*La animación aparecerDesdeAbajo tardará 0.8s e incrementalmente*/
+}
+
+.animacion-desde-arriba {
+    animation: aparecerDesdeArriba 0.8s ease both;      /*La animación aparecerDesdeArriba tardará 0.8s e incrementalmente*/
+}
+
+.animacion-desde-izquierda {
+    animation: aparecerDesdeIzquierda 0.8s ease both;       /*La animación aparecerDesdeIzquierda tardará 0.8s e incrementalmente*/
+}
+
+.animacion-desde-derecha {
+    animation: aparecerDesdeDerecha 0.8s ease both;     /*La animación aparecerDesdeDerecha tardará 0.8s e incrementalmente*/
+}
+
+/*
+    Retrasos para escalonar las animaciones
+*/
+.retraso-1 {
+    animation-delay: 0.15s;     /*Se declara un retraso de 0.15s para las animaciones que lo tengan*/
+}
+
+.retraso-2 {
+    animation-delay: 0.3s;      /*Se declara un retraso de 0.3s para las animaciones que lo tengan*/
+}
+
+.retraso-3 {
+    animation-delay: 0.45s;     /*Se declara un retraso de 0.45s para las animaciones que lo tengan*/
+}
+
+.retraso-4 {
+    animation-delay: 0.6s;      /*Se declara un retraso de 0.6s para las animaciones que lo tengan*/
+}
+
+/*
+    Animación de flotación
+*/
+.animacion-flotacion {
+    animation: flotacion 3s ease-in-out infinite;       /*La animación de flotar tardará 3s, será incremental y se efectuará infinitamente*/
+}
+
+/*
+    ------------- TRANSICIONES DE ELEMENTOS -----------------------------------------------------------------------------------------------
+*/
+
+/*
+    Transiciones suaves para enlaces y botones
+*/
+a,
+button {
+    transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease, opacity 0.3s ease;        /*Los enlaces y botones tendrán transición en el color de fuente, color de fondo, color de borde, de posición y de opacidad (todas tardarán 0.3s y se efectuarán incrementalmente)*/
+}
+
+/*
+    Efecto al pasar el ratón sobre los botones
+*/
+button:hover {
+    transform: translateY(-2px);        /*Al pasar el ratón por los botones se moverá 2px hacia arriba*/
+}
+
+/*
+    Efecto al pasar el ratón sobre las tarjetas
+*/
+.proyecto-card,
+.tarjeta {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;      /*Las tarjetas tienen una transición de posición y de sombra de 0.3 incrementalmente*/
+}
+
+.proyecto-card:hover,
+.tarjeta:hover {
+    transform: translateY(-5px);        /*Al pasar el ratón por las tarjetas se moverán 5px hacia arriba*/
+}
+
+/*
+    Transición para las imágenes
+*/
+img {
+    transition: transform 0.4s ease, opacity 0.4s ease;     /*Las imagenes tienen una transición de posición y de opacidad de 0.4s y se efectuarán incrementalmente*/
+}
+
+/*
+
+------------- ACCESIBILIDAD -----------------------------------------------------------------------------------------------
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #D98BAF;         PARTE AÑADIDA POR LA IA QUE NO HE PEDIDO NI AFECTA AL DESARROLLO DEL PROYECTO
+    outline-offset: 4px;
+}
+
+*/
